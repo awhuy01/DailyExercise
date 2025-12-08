@@ -25,30 +25,24 @@ struct ChallengeCardView: View {
                 .lineLimit(2)
             
             Spacer()
-            
-            Button(action: {
-                // 시작 액션
-            }) {
-                Text("시작하기")
-                    .font(.caption)
-                    .fontWeight(.bold)
-                    .foregroundColor(Color.blue) // 텍스트 색상
-                    .padding(.vertical, 8)
-                    .padding(.horizontal, 16)
-                    .background(Color.white)
-                    .cornerRadius(20)
-            }
-        }
-        .padding()
-        .frame(width: 160, height: 200) // 카드 크기 고정
+
+NavigationLink(destination: Text("운동 시작! 화이팅! 🔥")) {
+    
+    Text("시작하기")
+        .font(.caption)
+        .fontWeight(.bold)
+        .foregroundColor(Color.blue)
+        .padding(.vertical, 8)
+        .padding(.horizontal, 16)
+        .background(Color.white)
+        .cornerRadius(20)
+}
+.padding() 
+} 
+        .frame(width: 160, height: 200) 
         .background(
             LinearGradient(gradient: Gradient(colors: [Color.blue, Color.purple]), startPoint: .topLeading, endPoint: .bottomTrailing)
-        )
-        .cornerRadius(20)
-        .shadow(color: .gray.opacity(0.3), radius: 5, x: 0, y: 5)
+        ) 
+        .cornerRadius(20) 
     }
-}
-
-#Preview {
-    ChallengeCardView(challenge: sampleChallenges[0])
-}
+}  
